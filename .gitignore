@@ -1,0 +1,4 @@
+.claude
+.env
+spotify-genres-cache.json
+spotify-token-cache.json

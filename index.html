@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="de">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SPOTIFY / ARTIST INDEX</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="masthead">
+        <div class="masthead__row">
+            <div class="masthead__brand">
+                <span class="masthead__mark">◼</span>
+                <span class="masthead__title">SPOTIFY&nbsp;/&nbsp;ARTIST&nbsp;INDEX</span>
+            </div>
+            <div class="masthead__meta">
+                <span data-bind="today">—</span>
+                <span class="masthead__sep">·</span>
+                <span>MARKT&nbsp;CH</span>
+            </div>
+        </div>
+        <h1 class="masthead__headline">
+            EIN&nbsp;ROHES&nbsp;<br>
+            VERZEICHNIS&nbsp;DER&nbsp;<br>
+            <em>KLINGENDEN&nbsp;GEGENWART.</em>
+        </h1>
+        <form class="search" id="search-form" autocomplete="off">
+            <label class="search__label" for="search-input">Suche / Artist</label>
+            <input
+                id="search-input"
+                class="search__input"
+                type="search"
+                name="q"
+                value="rock"
+                placeholder="Artist eingeben…"
+                required>
+            <button class="search__submit" type="submit">SUCHEN&nbsp;→</button>
+        </form>
+    </header>
+
+    <main class="content">
+        <section class="block" aria-labelledby="today-heading">
+            <div class="block__header">
+                <span class="block__index">01</span>
+                <h2 class="block__title" id="today-heading">TOP&nbsp;3&nbsp;/&nbsp;HEUTE</h2>
+                <span class="block__sub">Suche: <code>year:2026</code></span>
+            </div>
+            <ol class="tracks" id="today-tracks" aria-live="polite">
+                <li class="tracks__placeholder">Lädt…</li>
+            </ol>
+        </section>
+
+        <section class="block" aria-labelledby="artists-heading">
+            <div class="block__header">
+                <span class="block__index">02</span>
+                <h2 class="block__title" id="artists-heading">ARTISTS&nbsp;/&nbsp;ERGEBNIS</h2>
+                <span class="block__sub" id="artists-count">—</span>
+            </div>
+            <ul class="grid" id="artists-grid" aria-live="polite">
+                <li class="grid__placeholder">Lädt…</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <span>API:&nbsp;<code>spotify-api.php</code></span>
+        <span class="footer__sep">·</span>
+        <span>SWISS&nbsp;BRUTALISM</span>
+        <span class="footer__sep">·</span>
+        <span>©&nbsp;<span data-bind="year">2026</span></span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
